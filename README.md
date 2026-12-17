@@ -1,12 +1,12 @@
 <!--
   GitHub profile README (fatterdev/fatterdev).
-  Portfolio of four projects with 16:9 brand graphics.
+  Featured project hero + portfolio of three projects with 16:9 brand graphics.
 -->
 
 <h1 align="center">FaTTerDev <code>@fatterdev</code></h1>
 
 <p align="center">
-  Building focused tools.
+  Building focused tools — two live, one more landing soon.
 </p>
 
 ---
@@ -34,54 +34,37 @@
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/fatterdev/ibis-assistant">
-        <img src="assets/ibis-assistant-social-preview.png" alt="Ibis Assistant - Living project memory" width="100%">
-      </a>
-      <br>
-      <h3><a href="https://github.com/fatterdev/ibis-assistant">Ibis Assistant</a></h3>
-      <p>MCP knowledge graph for real codebases - living project memory on git, AST and logs.</p>
-      <p><strong>Public · WIP</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/relando-og.jpg" alt="Relando - Desire the state." width="100%">
-      <br>
-      <h3>Relando</h3>
-      <p><em>Desire the state.</em></p>
-      <p><strong>Private · soon</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/fatterdev/rpt-studio">
-        <img src="assets/rpt-studio-social-preview.png" alt="rpt-studio - Design reports without the bands" width="100%">
-      </a>
-      <br>
-      <h3><a href="https://github.com/fatterdev/rpt-studio">rpt-studio</a></h3>
-      <p>Visual report designer for VS Code and Cursor: paginated canvas, neutral <code>.rpts</code>, import, export, HTML/PDF runtime.</p>
-      <p><strong>Public · v0.2.0</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/fatterdev/grindr-plus-plus">
-        <img src="assets/grindr-plus-plus-og.jpg" alt="Grindr++ - take them all" width="100%">
-      </a>
-      <br>
-      <h3><a href="https://github.com/fatterdev/grindr-plus-plus">Grindr++</a></h3>
-      <p><em>take them all</em> - Xposed / LSPosed module for Grindr.</p>
-      <p><strong>Public · WIP</strong></p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/fatterdev/ibis-assistant">
+  <img src="assets/ibis-assistant-social-preview.png" alt="Ibis Assistant — Living project memory" width="100%">
+</a>
+
+<h3><a href="https://github.com/fatterdev/ibis-assistant">Ibis Assistant</a></h3>
+<p>MCP knowledge graph for real codebases — living project memory on git, AST and logs.</p>
+<p><strong>Public · v0.2.0</strong></p>
+
+---
+
+<img src="assets/relando-og.jpg" alt="Relando — Desire the state." width="100%">
+
+<h3>Relando</h3>
+<p><em>Desire the state.</em></p>
+<p><strong>Private · soon</strong></p>
+
+---
+
+<a href="https://github.com/fatterdev/rpt-studio">
+  <img src="assets/rpt-studio-social-preview.png" alt="rpt-studio — Design reports without the bands" width="100%">
+</a>
+
+<h3><a href="https://github.com/fatterdev/rpt-studio">rpt-studio</a></h3>
+<p>Visual report designer for VS Code and Cursor: paginated canvas, neutral <code>.rpts</code>, import, export, HTML/PDF runtime.</p>
+<p><strong>Public · v0.2.0</strong></p>
 
 ---
 
 <p align="center">
   <sub>Live now:
     <a href="https://github.com/fatterdev/rpt-studio">fatterdev/rpt-studio</a>
-    ·
-    <a href="https://github.com/fatterdev/grindr-plus-plus">fatterdev/grindr-plus-plus</a>
     ·
     <a href="https://github.com/fatterdev/ibis-assistant">fatterdev/ibis-assistant</a>
   </sub>
