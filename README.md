@@ -26,10 +26,6 @@
 
 [Repository](https://github.com/fatterdev/rpt-studio) · [Documentation](https://fatterdev.github.io/rpt-studio/) · [Playground](https://fatterdev.github.io/rpt-studio/playground/) · [Examples](https://fatterdev.github.io/rpt-studio/examples/)
 
-<a href="https://fatterdev.github.io/rpt-studio/">
-  <img src="https://raw.githubusercontent.com/fatterdev/rpt-studio/main/assets/screenshots/designer.png" alt="The rpt-studio designer: a paginated WYSIWYG canvas" width="100%">
-</a>
-
 ---
 
 ## Projects
